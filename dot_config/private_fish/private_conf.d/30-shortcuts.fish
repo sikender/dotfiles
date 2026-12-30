@@ -8,7 +8,7 @@ if not status is-interactive
 end
 
 # --- Abbreviations (expand inline so real commands are saved in history) ------
-abbr -a c 'clear'
+abbr -a c 'clear; printf "\e[3J"'
 abbr -a reload 'exec fish'
 abbr -a paths 'string join \n $PATH'
 abbr -a dl 'curl -fLO'
@@ -32,6 +32,9 @@ end
 
 # Bash-style `!!` anywhere on the command line (e.g. `sudo !!`)
 abbr -a !! --position anywhere --function __fish_last_history_item
+
+# Wipe both screen and scrollback on Ctrl+L (overrides Fish's scrollback-push)
+bind ctrl-l 'printf "\e[2J\e[3J\e[H"' clear-screen
 
 # --- Transparent CLI Wrappers -------------------------------------------------
 # Modern `ls` via eza (use `command ls` if you ever need GNU ls)
