@@ -1,0 +1,19 @@
+# ==============================================================================
+# Bat Configuration
+# Location: ~/.config/bat/config
+# Docs:     https://github.com/sharkdp/bat#configuration-file
+# ==============================================================================
+
+# Syntax theme — run `bat --list-themes` to browse all built-in themes
+# (e.g. "Catppuccin Mocha", "Nord", "Dracula", "OneHalfDark", "ansi")
+--theme="OneHalfDark"
+
+# Show file header, line numbers, and Git modification markers in normal `bat` / `catp`
+# (The `cat` alias in Fish overrides this with --style=plain --paging=never.)
+--style="numbers,changes,header"
+
+# Enable italic syntax highlighting in terminals that support it
+--italic-text=always
+
+# Quit automatically if output fits on one screen (-F), preserve ANSI colors (-R)
+--pager="less -FR"

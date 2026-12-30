@@ -1,0 +1,104 @@
+# -----------
+# Shell
+# -----------
+{{- if eq .chezmoi.os "darwin" }}
+{{- if stat "/opt/homebrew/bin/fish" }}
+command = /opt/homebrew/bin/fish
+{{- else }}
+command = /usr/local/bin/fish
+{{- end }}
+{{- else }}
+command = /usr/bin/fish
+{{- end }}
+
+# -----------
+# Font
+# -----------
+font-family = "FiraCode Nerd Font"
+font-style-bold = false
+font-size = 14
+font-feature = cv06
+font-feature = zero
+font-feature = ss01
+font-feature = ss03
+font-feature = ss04
+font-feature = ss05
+font-feature = ss08
+font-feature = cv30
+font-feature = calt
+font-feature = liga
+
+adjust-cell-height = 15%
+
+# -----------
+# Theme
+# -----------
+theme = Cursor Dark
+
+# -----------
+# Window & GTK
+# -----------
+{{- if eq .chezmoi.os "linux" }}
+gtk-titlebar-style = tabs
+gtk-single-instance = true
+{{ end }}
+window-padding-x = 5
+window-padding-y = 0
+window-padding-balance = true
+window-padding-color = extend
+
+window-save-state = always
+window-inherit-working-directory = true
+tab-inherit-working-directory = true
+split-inherit-working-directory = true
+
+window-width = 120
+window-height = 35
+
+# -----------
+# Keybinds (Splits & Reload)
+# -----------
+keybind = ctrl+shift+d=new_split:right
+keybind = ctrl+shift+e=new_split:down
+keybind = alt+left=goto_split:left
+keybind = alt+right=goto_split:right
+keybind = alt+up=goto_split:top
+keybind = alt+down=goto_split:bottom
+keybind = ctrl+shift+z=toggle_split_zoom
+keybind = ctrl+shift+comma=reload_config
+
+# -----------
+# Cursor
+# -----------
+cursor-style = bar
+cursor-style-blink = false
+adjust-cursor-thickness = 150%
+
+# -----------
+# Mouse
+# -----------
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 2
+
+# -----------
+# Scrollback
+# -----------
+scrollback-limit = 25000
+
+# -----------
+# Shell integration
+# -----------
+shell-integration-features = no-cursor,sudo,no-title
+
+# -----------
+# Clipboard
+# -----------
+copy-on-select = false
+clipboard-trim-trailing-spaces = true
+
+# -----------
+# Misc
+# -----------
+confirm-close-surface = true
+bell-features = no-audio
+title = " "

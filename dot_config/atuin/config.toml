@@ -1,0 +1,58 @@
+# ==============================================================================
+# Atuin Shell History Configuration
+# Location: ~/.config/atuin/config.toml
+# Docs:     https://docs.atuin.sh/configuration/config/
+# ==============================================================================
+
+# --- Behavior & Sync ----------------------------------------------------------
+# Display timestamps in your local system timezone
+timezone = "local"
+
+# Date ordering: "us" (MM/DD) or "uk" (DD/MM) — uncomment to override
+# dialect = "uk"
+
+# Local-only by default. Set to `true` after running `atuin register` / `atuin login`.
+auto_sync = false
+
+# Updates are managed by `mise`, so disable Atuin's self-update check
+update_check = false
+
+# Strip trailing whitespace before saving commands
+strip_trailing_whitespace = true
+
+# Never record common secrets (AWS keys, GitHub PATs, Slack/Stripe tokens, etc.)
+secrets_filter = true
+
+# --- Search & Filtering -------------------------------------------------------
+# Fuzzy matching across history (options: prefix, fulltext, fuzzy, daemon-fuzzy)
+search_mode = "fuzzy"
+
+# Default search scope on Ctrl+R (press Ctrl+R again to cycle:
+# global -> host -> session -> directory -> workspace)
+filter_mode = "global"
+
+# Enable Git/Jujutsu repository workspace filtering
+workspaces = true
+
+# --- Interface ----------------------------------------------------------------
+# Compact inline drawer instead of taking over the full terminal screen
+style = "compact"
+inline_height = 20
+
+# Show full multi-line preview for long commands
+show_preview = true
+max_preview_height = 4
+show_help = true
+
+# Pressing Enter places the command on the prompt to review/edit before running
+enter_accept = false
+
+# Pressing Esc restores whatever you had typed before opening Atuin
+exit_mode = "return-original"
+
+# --- Optional Exclusions ------------------------------------------------------
+# Add regex patterns here for commands you never want stored in history:
+# history_filter = [
+#   "^secret-cmd",
+#   "^export .*TOKEN=",
+# ]

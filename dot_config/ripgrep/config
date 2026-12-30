@@ -1,0 +1,18 @@
+# ==============================================================================
+# Ripgrep Configuration
+# Location: ~/.config/ripgrep/config (loaded via RIPGREP_CONFIG_PATH in Fish)
+# Docs:     https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md
+# ==============================================================================
+
+# Case-insensitive search unless the pattern contains an uppercase letter
+--smart-case
+
+# Search hidden files/directories (dotfiles), while still respecting .gitignore
+--hidden
+
+# Always skip Git internals even though --hidden is enabled
+--glob=!.git/*
+
+# Truncate very long lines (e.g. minified JS/CSS) instead of flooding the terminal
+--max-columns=200
+--max-columns-preview

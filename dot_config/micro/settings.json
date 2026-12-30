@@ -1,0 +1,13 @@
+{
+    "autoindent": true,
+    "clipboard": "external",
+    "eofnewline": true,
+    "mkparents": true,
+    "rmtrailingws": true,
+    "ruler": true,
+    "scrollbar": true,
+    "softwrap": true,
+    "tabsize": 4,
+    "tabstospaces": true,
+    "wordwrap": true
+}

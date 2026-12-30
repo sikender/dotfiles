@@ -1,0 +1,18 @@
+[tools]
+atuin = "latest"
+bat = "latest"
+chezmoi = "latest"
+delta = "latest"
+eza = "latest"
+fd = "latest"
+fzf = "latest"
+gh = "latest"
+jq = "latest"
+ripgrep = "latest"
+shellcheck = "latest"
+starship = "latest"
+tlrc = "latest"
+zoxide = "latest"
+
+[hooks]
+postinstall = "if command -v fish >/dev/null 2>&1; then fish -c 'functions -q update-completions; and update-completions'; fi"
