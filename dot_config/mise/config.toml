@@ -12,6 +12,7 @@ ripgrep = "latest"
 shellcheck = "latest"
 starship = "latest"
 tlrc = "latest"
+uv = "latest"
 zoxide = "latest"
 
 [hooks]
